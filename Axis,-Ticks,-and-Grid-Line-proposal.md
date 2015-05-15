@@ -6,8 +6,7 @@ _This is currently just a proposal._
   <c3-[x,y]-axis
     type='(timeseries)'
     label=''
-  >
-  </c3-[x,y]-axis>
+  />
 </c3-chart>
 ```
 
@@ -21,10 +20,22 @@ Additional params we could support:
     <c3-tick
       format='' // http://c3js.org/reference.html#axis-x-tick-format
       no-fit // http://c3js.org/reference.html#axis-x-tick-fit
-    >
+    />
   </c3-[x,y]-axis>
 </c3-chart>
 ```
 
 Additional params we could support:
 * just about everything here, down: http://c3js.org/reference.html#axis-x-tick-centered
+
+# c3-[x,y]-grid-line
+```
+<c3-chart>
+  <c3-[x,y]-grid-line
+    value=''
+    text=''
+    position=''
+    class=''
+  />
+</c3-chart>
+```
