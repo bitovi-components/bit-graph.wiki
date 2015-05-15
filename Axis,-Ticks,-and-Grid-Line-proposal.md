@@ -39,3 +39,5 @@ Additional params we could support:
   />
 </c3-chart>
 ```
+
+Reference: http://c3js.org/reference.html#grid-x-show.
