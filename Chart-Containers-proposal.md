@@ -1,3 +1,5 @@
+_This is currently a draft proposal._
+
 # c3-chart
 ```
 <c3-chart
