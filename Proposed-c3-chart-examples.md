@@ -22,8 +22,9 @@ Reference: http://c3js.org/samples/timeseries.html
 # Spline Chart
 Reference: http://c3js.org/samples/chart_spline.html
 ```
-<c3-chart>
-  <!-- TODO -->
+<c3-chart type="spline">
+  <c3-series label="data1" data="[30, 200, 100, 400, 150, 250]" />
+  <c3-series label="data2" data="[50, 20, 10, 40, 15, 25]" />
 </c3-chart>
 ```
 
@@ -31,7 +32,9 @@ Reference: http://c3js.org/samples/chart_spline.html
 Reference: http://c3js.org/samples/simple_xy.html
 ```
 <c3-chart>
-  <!-- TODO -->
+  <c3-series label="data1" data="[30, 200, 100, 400, 150, 250]" />
+  <c3-series label="data2" data="[50, 20, 10, 40, 15, 25]" />
+  <c3-x-axis values="[30, 50, 100, 230, 300, 310]" />
 </c3-chart>
 ```
 
