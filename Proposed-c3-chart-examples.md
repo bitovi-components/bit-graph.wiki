@@ -11,7 +11,11 @@ Reference: http://c3js.org/samples/simple_multiple.html
 Reference: http://c3js.org/samples/timeseries.html
 ```
 <c3-chart>
-  <!-- TODO -->
+  <c3-series label="data1" data="[30, 200, 100, 400, 150, 250]" />
+  <c3-series label="data2" data="[50, 20, 10, 40, 15, 25]" />
+  <c3-x-axis type="timeseries" values="['2013-01-01', '2013-01-02', '2013-01-03', '2013-01-04', '2013-01-05', '2013-01-06']">
+    <c3-tick format="%Y-%m-%d" />
+  </c3-x-axis>
 </c3-chart>
 ```
 
