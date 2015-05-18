@@ -6,6 +6,7 @@ _This is currently just a proposal._
   <c3-[x,y]-axis
     type='(timeseries)'
     label=''
+    values='[]' // e.g. timeseries values - http://c3js.org/samples/timeseries.html
   />
 </c3-chart>
 ```
@@ -20,7 +21,6 @@ Additional params we could support:
     <c3-tick
       format='' // http://c3js.org/reference.html#axis-x-tick-format
       no-fit // http://c3js.org/reference.html#axis-x-tick-fit
-      values='[]' // e.g. timeseries values - http://c3js.org/samples/timeseries.html
     />
   </c3-[x,y]-axis>
 </c3-chart>
