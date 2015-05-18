@@ -3,7 +3,7 @@ Reference: http://c3js.org/samples/simple_multiple.html
 ```
 <c3-chart>
   <c3-series label="data1" data="[30, 200, 100, 400, 150, 250]" />
-  <c3-series label="data3" data="[50, 20, 10, 40, 15, 25]" />
+  <c3-series label="data2" data="[50, 20, 10, 40, 15, 25]" />
 </c3-chart>
 ```
 
